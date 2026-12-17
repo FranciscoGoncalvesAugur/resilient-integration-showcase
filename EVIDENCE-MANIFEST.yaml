@@ -1,0 +1,47 @@
+schemaVersion: 2
+packageId: REP-INT-001
+version: 0.1.0-rc.1
+candidateCommitBinding: O commit Git que contém este manifesto é registrado com o hash do manifesto na revisão de controle.
+supersedes: []
+claims:
+- id: CLM-INT-301
+  statement: Defini autoridade, estados e semântica de correlação para um contrato de integração delimitado.
+- id: CLM-INT-302
+  statement: Implementei e executei uma demonstração sintética que mantém um único efeito sob replay e concorrência local e rejeita conflito de payload.
+evidence:
+- id: EVD-INT-301
+  claimId: CLM-INT-301
+  level: E1
+  scenario: DOCUMENTARY_REVIEW
+  status: LOCAL_VERIFIED
+  case: cases/contract-and-data-authority.md
+  result: verification/result.md
+- id: EVD-INT-302
+  claimId: CLM-INT-302
+  level: E2
+  scenario: SYNTHETIC
+  status: LOCAL_VERIFIED
+  case: demonstrations/idempotent_consumer.py
+  result: verification/result.md
+artifacts:
+- path: README.md
+  sha256: 57f5cd44150924aeff6c1ba0f7c9cf1e8cac983675627d7801651a27598f3c25
+- path: DISCLOSURE.md
+  sha256: dc85f644fdd6d59f388dadc69e19d20d61769e732d791819650753b2c96c6f9f
+- path: cases/contract-and-data-authority.md
+  sha256: 7df53034b9f45ed31198aef335abcd58ead64b6608d50cd595fda24684e51459
+- path: demonstrations/idempotent_consumer.py
+  sha256: ed97503f6052631ffc7e5cf5b8c47152df3aa4d1bd1d9ef4eb4e8d446344cf7d
+- path: demonstrations/test_idempotent_consumer.py
+  sha256: 4d62f0fd02d660b84254e879d0e7d2e28698fdb407bbbc3a7df5b9c6fa54d755
+- path: verification/result.md
+  sha256: fa5c8e3cfd360029b70bafe93b0528cb20d0247058301fda0ac8e0d6bf60aaef
+review:
+  date: '2026-12-16'
+  role: Curador de Evidências
+  scope: Revisão local de um caso documental E1 e uma demonstração sintética E2
+provenance:
+  kind: INDEPENDENT_SYNTHETIC
+  reference: REP-INT-001/0.1.0-rc.1
+publicationStatus: NOT_AUTHORIZED
+externalVerification: NOT_PERFORMED
